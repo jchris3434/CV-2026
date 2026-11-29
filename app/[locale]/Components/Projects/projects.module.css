@@ -210,8 +210,8 @@
   z-index: 1;
   display: grid;
   place-items: center;
-  width: 3.25rem;
-  height: 3.25rem;
+  width: 3.5rem;
+  height: 3.5rem;
   border: 1px solid rgb(255 255 255 / 0.4);
   border-radius: 50%;
   background: rgb(10 13 20 / 0.55);
@@ -225,8 +225,8 @@
 }
 
 .playButton svg {
-  width: 1.2rem;
-  height: 1.2rem;
+  width: 1.3rem;
+  height: 1.3rem;
   fill: currentColor;
 }
 
@@ -234,16 +234,6 @@
   border-color: transparent;
   background: var(--coral);
   scale: 1.18;
-}
-
-.cellFeatured .playButton {
-  width: 4.5rem;
-  height: 4.5rem;
-}
-
-.cellFeatured .playButton svg {
-  width: 1.6rem;
-  height: 1.6rem;
 }
 
 /* Légende posée sur la vignette (le clic la traverse jusqu'au bouton). */
@@ -389,18 +379,8 @@
 ========================= */
 
 /* Fenêtre moyenne : les vignettes à la une sont étroites, les longs titres
-   restent sur deux lignes et ne recouvrent plus le bouton de lecture. */
+   restent sur deux lignes. */
 @media (min-width: 901px) and (max-width: 1200px) {
-  .cellFeatured .playButton {
-    width: 3.25rem;
-    height: 3.25rem;
-  }
-
-  .cellFeatured .playButton svg {
-    width: 1.2rem;
-    height: 1.2rem;
-  }
-
   .cellFeatured .caption {
     padding: 1rem 1.15rem;
   }
@@ -446,15 +426,5 @@
   .grid > .cellWide:last-child {
     grid-column: auto;
     aspect-ratio: 16 / 9;
-  }
-
-  .cellFeatured .playButton {
-    width: 3.25rem;
-    height: 3.25rem;
-  }
-
-  .cellFeatured .playButton svg {
-    width: 1.2rem;
-    height: 1.2rem;
   }
 }
